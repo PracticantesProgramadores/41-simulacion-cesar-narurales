@@ -1,0 +1,346 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Playfair Display", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #1e90ff 0, #142a55 50%, #041b7e 100%);
+  color: #f9fafb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  line-height: 1.35;
+}
+
+/* Contenedores principales */
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Tarjetas */
+.card {
+  background: rgba(15, 23, 42, 0.92);
+  border-radius: 1.1rem;
+  padding: 1.5rem 1.5rem 1.25rem;
+  box-shadow:
+    0 18px 36px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(148, 163, 184, 0.1);
+  backdrop-filter: blur(16px);
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+/* Landing */
+.landing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.landing-card h1 {
+  font-size: clamp(1.8rem, 3.2vw, 2.2rem);
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.subtitle {
+  color: #cbd5f5;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.info-block {
+  margin-bottom: 1.1rem;
+}
+
+.info-block h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.5fr);
+  gap: 1.25rem;
+  margin-bottom: 1.1rem;
+}
+
+.info-grid h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+ul,
+ol {
+  margin-left: 1.1rem;
+  margin-top: 0.15rem;
+}
+
+li {
+  margin-bottom: 0.15rem;
+}
+
+.score-box {
+  border-radius: 0.75rem;
+  border: 1px solid rgba(96, 165, 250, 0.6);
+  padding: 0.75rem 1rem;
+  background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.25), transparent);
+}
+
+/* Botones */
+button {
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.primary-btn,
+.secondary-btn {
+  border-radius: 999px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.1s ease,
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #0b1120;
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(34, 197, 94, 0.55);
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
+}
+
+.secondary-btn {
+  background: rgba(15, 23, 42, 0.85);
+  color: #e5e7eb;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+}
+
+.secondary-btn:hover {
+  background: rgba(30, 64, 175, 0.85);
+  border-color: rgba(191, 219, 254, 0.8);
+}
+
+.secondary-btn:active {
+  transform: translateY(1px);
+}
+
+/* Botón principal landing */
+#startBtn {
+  margin-top: 1.1rem;
+  min-width: 190px;
+  align-self: center;
+}
+
+/* Quiz */
+.quiz-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.quiz-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.9);
+  padding-bottom: 0.75rem;
+}
+
+.quiz-header h2 {
+  font-size: 1.5rem;
+}
+
+#progressText {
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+#questionContainer h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Opciones */
+.options {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.option-btn {
+  width: 100%;
+  text-align: left;
+  border-radius: 0.75rem;
+  padding: 0.8rem 1rem;
+  background: rgba(15, 23, 42, 0.8);
+  color: #e5e7eb;
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.08s ease,
+    box-shadow 0.08s ease;
+}
+
+.option-btn:hover {
+  background: rgba(30, 64, 175, 0.8);
+  border-color: rgba(191, 219, 254, 0.9);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
+  transform: translateY(-1px);
+}
+
+.option-btn.selected {
+  background: rgba(22, 163, 74, 0.12);
+  border-color: rgba(74, 222, 128, 0.9);
+  box-shadow: 0 0 0 1px rgba(74, 222, 128, 0.7);
+}
+
+.option-letter {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(75, 85, 99, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.option-text {
+  flex: 1;
+}
+
+/* Footer del quiz */
+.quiz-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  border-top: 1px solid rgba(51, 65, 85, 0.9);
+  padding-top: 1rem;
+}
+
+.quiz-footer button:disabled {
+  opacity: 0.4;
+  cursor: default;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Modal de resultados */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+/* Asegura que el modal no se vea cuando tiene la clase hidden */
+.modal.hidden {
+  display: none;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  position: relative;
+  max-width: 480px;
+  width: 90%;
+  background: rgba(15, 23, 42, 0.97);
+  border-radius: 1.25rem;
+  padding: 2rem 1.75rem 1.75rem;
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.8),
+    0 0 0 1px rgba(148, 163, 184, 0.2);
+  text-align: center;
+}
+
+.modal-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.result-score {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e5e7eb;
+  margin-bottom: 0.75rem;
+}
+
+.result-message {
+  margin-bottom: 0.5rem;
+}
+
+.result-recommendation {
+  color: #cbd5f5;
+  margin-bottom: 1.25rem;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Responsivo */
+@media (max-width: 720px) {
+  .card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .info-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .quiz-footer {
+    flex-direction: column-reverse;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+
+  .quiz-footer button {
+    width: 100%;
+    justify-content: center;
+  }
+}

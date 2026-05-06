@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Juego: El origen de la vida y la evolución</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Página de aterrizaje -->
+  <main class="container" id="landing">
+    <section class="card landing-card">
+      <h1>El origen de la vida y la evolución</h1>
+      <p class="subtitle">
+        Pon a prueba tus conocimientos sobre el origen de la vida y las teorías evolutivas.
+      </p>
+
+      <section class="info-block">
+        <h2>¿De qué trata el juego?</h2>
+        <p>Explorarás ideas como:</p>
+        <ul>
+          <li>El fijismo y el creacionismo</li>
+          <li>El lamarckismo y sus errores</li>
+          <li>La selección natural de Darwin</li>
+          <li>El neodarwinismo</li>
+          <li>Casos reales como la mariposa del abedul</li>
+          <li>Pruebas científicas de la evolución</li>
+        </ul>
+      </section>
+
+      <section class="info-grid">
+        <div>
+          <h3>¿Qué aprenderás?</h3>
+          <ul>
+            <li>Diferenciar teorías antiguas y modernas</li>
+            <li>Entender por qué algunas teorías fueron descartadas</li>
+            <li>Reconocer cómo el ambiente influye en la evolución</li>
+            <li>Comprender qué es una especie y por qué ocurre la extinción</li>
+          </ul>
+        </div>
+        <div>
+          <h3>¿Cómo se juega?</h3>
+          <ol>
+            <li>Presiona <strong>“Comenzar juego”</strong>.</li>
+            <li>Responde 10 preguntas de elección múltiple.</li>
+            <li>Cada pregunta tiene una sola respuesta correcta.</li>
+            <li>Al final verás tu calificación y retroalimentación.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="info-grid">
+        <div>
+          <h3>¿Para qué sirve este juego?</h3>
+          <ul>
+            <li>Refuerza contenidos de Ciencias Naturales / Biología</li>
+            <li>Desarrolla pensamiento crítico</li>
+            <li>Facilita el aprendizaje de forma interactiva</li>
+            <li>Ideal para clases, evaluaciones o refuerzo académico</li>
+          </ul>
+        </div>
+        <div class="score-box">
+          <h3>Puntuación sugerida</h3>
+          <ul>
+            <li><strong>10/10</strong>: Experto en evolución</li>
+            <li><strong>7–9</strong>: Muy buen conocimiento</li>
+            <li><strong>5–6</strong>: Buen intento, puedes mejorar</li>
+            <li><strong>0–4</strong>: Repasa el tema y vuelve a jugar</li>
+          </ul>
+        </div>
+      </section>
+
+      <button id="startBtn" class="primary-btn">
+        COMENZAR JUEGO
+      </button>
+    </section>
+  </main>
+
+  <!-- Juego de preguntas -->
+  <main class="container hidden" id="quiz">
+    <section class="card quiz-card">
+      <header class="quiz-header">
+        <h2>Juego: El origen de la vida y la evolución</h2>
+        <p id="progressText"></p>
+      </header>
+
+      <section id="questionContainer">
+        <h3 id="questionText"></h3>
+        <div id="optionsContainer" class="options"></div>
+      </section>
+
+      <footer class="quiz-footer">
+        <button id="prevBtn" class="secondary-btn" disabled>Anterior</button>
+        <button id="nextBtn" class="primary-btn">Siguiente</button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Modal de resultados -->
+  <div id="resultModal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <h2>Tu resultado final</h2>
+      <p class="result-score" id="resultScore">Calificación: 0 / 10</p>
+      <p class="result-message" id="resultMessage"></p>
+      <p class="result-recommendation" id="resultRecommendation"></p>
+
+      <div class="modal-buttons">
+        <button id="retryBtn" class="primary-btn">Volver a intentar</button>
+        <button id="homeBtn" class="secondary-btn">Ir a la página de inicio</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
